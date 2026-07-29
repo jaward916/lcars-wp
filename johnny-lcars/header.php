@@ -17,10 +17,6 @@
 
 <div class="site-shell">
 	<header class="site-header" role="banner">
-		<div class="lcars-frame-top" aria-hidden="true">
-			<span></span><span></span><span></span><span></span>
-		</div>
-
 		<div class="site-header__inner">
 			<div class="brand-stack">
 				<div class="brand-mark" aria-hidden="true">LCARS</div>
@@ -41,24 +37,24 @@
 					<?php endif; ?>
 				</div>
 			</div>
-
-			<button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false">
-				<span class="menu-toggle__bars" aria-hidden="true"></span>
-				<span class="menu-toggle__text"><?php esc_html_e('Menu', 'johnny-lcars'); ?></span>
-			</button>
-
-			<nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e('Primary', 'johnny-lcars'); ?>">
-				<?php
-				wp_nav_menu(array(
-					'theme_location' => 'primary',
-					'menu_id'        => 'primary-menu',
-					'menu_class'     => 'primary-menu',
-					'container'      => false,
-					'fallback_cb'    => 'wp_page_menu',
-				));
-				?>
-			</nav>
 		</div>
+
+		<button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false">
+			<span class="menu-toggle__bars" aria-hidden="true"></span>
+			<span class="menu-toggle__text"><?php esc_html_e('Menu', 'johnny-lcars'); ?></span>
+		</button>
+
+		<nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e('Primary', 'johnny-lcars'); ?>">
+			<?php
+			wp_nav_menu(array(
+				'theme_location' => 'primary',
+				'menu_id'        => 'primary-menu',
+				'menu_class'     => 'primary-menu',
+				'container'      => false,
+				'fallback_cb'    => 'wp_page_menu',
+			));
+			?>
+		</nav>
 	</header>
 
 	<main id="primary" class="site-main">
