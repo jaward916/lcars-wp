@@ -1,0 +1,27 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Generated archives and packaging output
+*.zip
+*.tar
+*.tar.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Dependency/build folders, in case tooling is added later
+node_modules/
+vendor/
+dist/
+build/
+
+# WordPress local config if a full install is added here later
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
