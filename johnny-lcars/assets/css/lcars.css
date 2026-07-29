@@ -167,7 +167,7 @@ textarea {
 }
 
 .site-header__inner {
-	background: linear-gradient(90deg, var(--orange) 0 var(--rail), transparent var(--rail));
+	background: linear-gradient(90deg, var(--violet) 0 var(--rail), transparent var(--rail));
 	border-top-left-radius: var(--radius-big);
 	border-top-right-radius: var(--radius-big);
 }
@@ -180,7 +180,7 @@ textarea {
 
 .brand-mark {
 	align-items: flex-end;
-	background: var(--orange);
+	background: var(--violet);
 	border-top-left-radius: var(--radius-big);
 	color: #000;
 	display: flex;
@@ -195,7 +195,7 @@ textarea {
 .site-branding {
 	align-content: center;
 	background: var(--space-black);
-	border: 8px solid var(--orange);
+	border: 8px solid var(--violet);
 	border-left: 8px solid var(--space-black);
 	border-radius: 0 var(--radius-big) 0 0;
 	padding: clamp(20px, 4vw, 52px);
@@ -224,7 +224,7 @@ textarea {
 
 .main-navigation {
 	background: var(--space-black);
-	border: 8px solid var(--orange);
+	border: 8px solid var(--violet);
 	border-left-width: var(--rail);
 	border-radius: 0 0 var(--radius-big) var(--radius-big);
 	margin-top: 0;
